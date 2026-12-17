@@ -35,6 +35,13 @@ export default function SupportPage() {
               <span className="text-sm text-gray-800">이용 가이드</span>
               <span className="text-xs text-gray-400">보기</span>
             </button>
+            <Link
+              href="/account-deletion"
+              className="flex items-center justify-between px-4 py-3.5"
+            >
+              <span className="text-sm text-gray-800">계정 및 데이터 삭제 요청</span>
+              <span className="text-xs text-gray-400">로그인 없이 요청</span>
+            </Link>
             <button
               type="button"
               onClick={() => requireAuth(() => router.push("/my/inquiries"))}
